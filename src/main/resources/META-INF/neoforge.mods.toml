@@ -1,0 +1,53 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "LGPL v2.1"
+
+[[mods]]
+modId = "botanypotsmulti"
+version = "${version}"
+displayName = "Botany Pots Multi"
+credits = "Built on top of Botany Pots by Darkhax."
+authors = "Community"
+description = "An addon for Botany Pots that adds multi-slot pots (2, 4, 8 and 16 independent crops per block)."
+
+[[dependencies.botanypotsmulti]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.209,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.botanypotsmulti]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1, 1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.botanypotsmulti]]
+modId = "botanypots"
+type = "required"
+versionRange = "[21.1.41,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.botanypotsmulti]]
+modId = "bookshelf"
+type = "required"
+versionRange = "[21.1.75, 21.2)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.botanypotsmulti]]
+modId = "prickle"
+type = "required"
+versionRange = "[21.1, 21.2)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.botanypotsmulti]]
+modId = "botanypotstiers"
+type = "optional"
+versionRange = "[7.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "QEQ",
+    "ESE"
+  ],
+  "key": {
+    "Q": {
+      "item": "botanypotsmulti:quad_botany_pot"
+    },
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "id": "botanypotsmulti:octo_botany_pot",
+    "count": 1
+  }
+}

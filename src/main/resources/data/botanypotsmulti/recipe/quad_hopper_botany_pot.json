@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "botanypotsmulti:quad_hopper_pot",
+  "ingredients": [
+    {
+      "item": "minecraft:hopper"
+    },
+    {
+      "item": "botanypotsmulti:quad_botany_pot"
+    }
+  ],
+  "result": {
+    "id": "botanypotsmulti:quad_hopper_botany_pot",
+    "count": 1
+  }
+}

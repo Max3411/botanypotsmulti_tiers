@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "tier=none": {
+      "model": "botanypotsmulti:block/quad_botany_pot"
+    },
+    "tier=elite": {
+      "model": "botanypotsmulti:block/quad_botany_pot_elite"
+    },
+    "tier=ultra": {
+      "model": "botanypotsmulti:block/quad_botany_pot_ultra"
+    },
+    "tier=mega": {
+      "model": "botanypotsmulti:block/quad_botany_pot_mega"
+    },
+    "tier=giga": {
+      "model": "botanypotsmulti:block/quad_botany_pot_giga"
+    },
+    "tier=tera": {
+      "model": "botanypotsmulti:block/quad_botany_pot_tera"
+    },
+    "tier=peta": {
+      "model": "botanypotsmulti:block/quad_botany_pot_peta"
+    },
+    "tier=exa": {
+      "model": "botanypotsmulti:block/quad_botany_pot_exa"
+    },
+    "tier=omega": {
+      "model": "botanypotsmulti:block/quad_botany_pot_omega"
+    }
+  }
+}

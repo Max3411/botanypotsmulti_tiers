@@ -1,0 +1,19 @@
+{
+  "block.botanypotsmulti.twin_botany_pot": "Twin Botany Pot",
+  "block.botanypotsmulti.twin_hopper_botany_pot": "Twin Hopper Botany Pot",
+  "block.botanypotsmulti.twin_waxed_botany_pot": "Twin Waxed Botany Pot",
+  "block.botanypotsmulti.quad_botany_pot": "Quad Botany Pot",
+  "block.botanypotsmulti.quad_hopper_botany_pot": "Quad Hopper Botany Pot",
+  "block.botanypotsmulti.quad_waxed_botany_pot": "Quad Waxed Botany Pot",
+  "block.botanypotsmulti.octo_botany_pot": "Octo Botany Pot",
+  "block.botanypotsmulti.octo_hopper_botany_pot": "Octo Hopper Botany Pot",
+  "block.botanypotsmulti.octo_waxed_botany_pot": "Octo Waxed Botany Pot",
+  "block.botanypotsmulti.hexa_botany_pot": "Hexa Botany Pot",
+  "block.botanypotsmulti.hexa_hopper_botany_pot": "Hexa Hopper Botany Pot",
+  "block.botanypotsmulti.hexa_waxed_botany_pot": "Hexa Waxed Botany Pot",
+  "itemGroup.botanypotsmulti.tab": "Botany Pots Multi",
+  "tooltip.botanypotsmulti.slots": "Grows %s crops at once",
+  "tooltip.botanypotsmulti.click": "Right-click to open one menu for all crops",
+  "container.botanypotsmulti.multi_pot": "Multi Botany Pot",
+  "tooltip.botanypotsmulti.harvest": "Right-click a grown crop to harvest it (basic pots)"
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "botanypotsmulti:hexa_waxed_botany_pot",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "botanypotsmulti:hexa_waxed_botany_pot",
+              "properties": [
+                "tier"
+              ]
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "botanypotsmulti:hexa_waxed_botany_pot"
+}

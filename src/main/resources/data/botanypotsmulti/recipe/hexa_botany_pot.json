@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ONO",
+    "NBN"
+  ],
+  "key": {
+    "O": {
+      "item": "botanypotsmulti:octo_botany_pot"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "B": {
+      "item": "minecraft:beacon"
+    }
+  },
+  "result": {
+    "id": "botanypotsmulti:hexa_botany_pot",
+    "count": 1
+  }
+}

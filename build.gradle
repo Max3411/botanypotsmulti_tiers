@@ -1,0 +1,46 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.112'
+}
+
+version = mod_version
+group = 'net.botanypotsmulti'
+base { archivesName = "botanypotsmulti-neoforge-${minecraft_version}" }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    maven { name = 'BlameJared'; url = 'https://maven.blamejared.com' }
+}
+
+neoForge {
+    version = neoforge_version
+    parchment {
+        minecraftVersion = parchment_minecraft
+        mappingsVersion = parchment_version
+    }
+    runs {
+        client { client() }
+        server { server() }
+    }
+    mods {
+        "${mod_id}" { sourceSet sourceSets.main }
+    }
+}
+
+dependencies {
+    implementation "net.darkhax.botanypots:botanypots-neoforge-1.21.1:${botanypots_version}"
+    implementation "net.darkhax.bookshelf:bookshelf-neoforge-1.21.1:${bookshelf_version}"
+    implementation "net.darkhax.pricklemc:prickle-neoforge-1.21.1:${prickle_version}"
+
+    // Botany Pots Tiers is an optional dependency: compile against it, and also load it in the dev client.
+    compileOnly files('libs/botanypotstiers-advanced-neoforge-1_21_1-7_1_0.jar')
+    localRuntime files('libs/botanypotstiers-advanced-neoforge-1_21_1-7_1_0.jar')
+}
+
+// Fill in ${version} in neoforge.mods.toml
+tasks.named('processResources') {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand(version: project.version) }
+}

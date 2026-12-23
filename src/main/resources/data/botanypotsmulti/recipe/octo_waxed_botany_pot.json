@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "botanypotsmulti:waxed_octo_pot",
+  "ingredients": [
+    {
+      "item": "minecraft:honeycomb"
+    },
+    {
+      "item": "botanypotsmulti:octo_botany_pot"
+    }
+  ],
+  "result": {
+    "id": "botanypotsmulti:octo_waxed_botany_pot",
+    "count": 1
+  }
+}

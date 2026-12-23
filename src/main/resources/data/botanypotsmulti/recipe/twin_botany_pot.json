@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PIP",
+    "III"
+  ],
+  "key": {
+    "P": {
+      "tag": "botanypots:botany_pots"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "botanypotsmulti:twin_botany_pot",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TGT",
+    "GDG"
+  ],
+  "key": {
+    "T": {
+      "item": "botanypotsmulti:twin_botany_pot"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "botanypotsmulti:quad_botany_pot",
+    "count": 1
+  }
+}
