@@ -36,7 +36,7 @@ dependencies {
 
     // Botany Pots Tiers is an optional dependency: compile against it, and also load it in the dev client.
     compileOnly files('libs/botanypotstiers-advanced-neoforge-1_21_1-7_1_0.jar')
-    localRuntime files('libs/botanypotstiers-advanced-neoforge-1_21_1-7_1_0.jar')
+    runtimeOnly files('libs/botanypotstiers-advanced-neoforge-1_21_1-7_1_0.jar')
 }
 
 // Fill in ${version} in neoforge.mods.toml
